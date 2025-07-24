@@ -5,3 +5,4 @@
 - 2025-07-23: optimize tokenURI loop
 - 2025-07-23: refactor contract for gas efficiency
 - 2025-07-24: add events for tracking
+- 2025-07-24: refactor contract for gas efficiency
