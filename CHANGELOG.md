@@ -7,3 +7,4 @@
 - 2025-07-24: add events for tracking
 - 2025-07-24: refactor contract for gas efficiency
 - 2025-08-02: configure hardhat network
+- 2025-08-02: style landing page
