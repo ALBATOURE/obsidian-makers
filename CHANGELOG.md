@@ -9,3 +9,4 @@
 - 2025-08-02: configure hardhat network
 - 2025-08-02: style landing page
 - 2025-08-07: clean up unused imports
+- 2025-08-07: improve error handling in deploy script
