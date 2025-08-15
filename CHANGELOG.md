@@ -11,3 +11,4 @@
 - 2025-08-07: clean up unused imports
 - 2025-08-07: improve error handling in deploy script
 - 2025-08-15: fix mint logic edge case
+- 2025-08-15: add security notes
